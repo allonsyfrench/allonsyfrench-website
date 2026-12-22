@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="560" viewBox="0 0 200 560" fill="none" stroke="#8F611F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- baguette -->
+  <g transform="translate(40 40) rotate(-35)">
+    <path d="M-48 0C-48 -9 -40 -12 -30 -12H30C40 -12 48 -9 48 0C48 9 40 12 30 12H-30C-40 12 -48 9 -48 0Z"/>
+    <path d="M-30 -6L-20 5M-12 -7L-2 5M6 -7L16 5M24 -6L32 4"/>
+  </g>
+  <!-- fleur-de-lis -->
+  <g transform="translate(140 70) scale(0.5) translate(-50 -50)">
+    <path d="M50 6C62 19 63 36 50 56C37 36 38 19 50 6Z"/>
+    <path d="M46 56C40 45 27 41 19 47C12 53 14 63 23 65C29 66 32 61 30 57"/>
+    <path d="M54 56C60 45 73 41 81 47C88 53 86 63 77 65C71 66 68 61 70 57"/>
+    <path d="M31 59H69"/>
+    <path d="M45 61C44 74 38 82 31 90M55 61C56 74 62 82 69 90M50 62V84"/>
+  </g>
+  <!-- croissant -->
+  <g transform="translate(60 168)">
+    <path d="M-44 10C-42 -14 -24 -30 0 -30C24 -30 42 -14 44 10C40 14 34 13 31 8C24 -4 12 -8 0 -8C-12 -8 -24 -4 -31 8C-34 13 -40 14 -44 10Z"/>
+    <path d="M-31 8C-28 -4 -26 -12 -22 -20M-14 -7C-12 -16 -10 -23 -6 -29M14 -7C12 -16 10 -23 6 -29M31 8C28 -4 26 -12 22 -20"/>
+  </g>
+  <!-- waving flag -->
+  <g transform="translate(140 175)">
+    <path d="M-26 -30V34"/>
+    <path d="M-26 -28C-14 -34 -2 -22 10 -28C18 -32 24 -30 28 -28V2C24 0 18 -2 10 2C-2 8 -14 -4 -26 2Z"/>
+    <path d="M-8 -26.5V2.5M10 -28V2"/>
+  </g>
+  <!-- maple leaf -->
+  <g transform="translate(55 275) scale(0.017) translate(-4800 -2400)">
+    <path stroke-width="130" d="M4890 4430l-45-863a95 95 0 0 1 111-98l859 151-116-320a65 65 0 0 1 20-73l941-762-212-99a65 65 0 0 1-34-79l186-572-542 115a65 65 0 0 1-73-38l-105-247-423 454a65 65 0 0 1-111-57l204-1052-327 189a65 65 0 0 1-91-27l-332-652-332 652a65 65 0 0 1-91 27l-327-189 204 1052a65 65 0 0 1-111 57l-423-454-105 247a65 65 0 0 1-73 38l-542-115 186 572a65 65 0 0 1-34 79l-212 99 941 762a65 65 0 0 1 20 73l-116 320 859-151a95 95 0 0 1 111 98l-45 863z"/>
+  </g>
+  <!-- boule / round loaf -->
+  <g transform="translate(145 290)">
+    <path d="M-34 10C-34 -12 -18 -24 0 -24C18 -24 34 -12 34 10C34 16 30 18 24 18H-24C-30 18 -34 16 -34 10Z"/>
+    <path d="M-14 -16C-10 -6 -10 4 -14 12M0 -20C3 -8 3 4 0 14M14 -16C10 -6 10 4 14 12"/>
+  </g>
+  <!-- trillium -->
+  <g transform="translate(60 375)">
+    <path d="M0 2C-8 -4 -8 -18 0 -24C8 -18 8 -4 0 2Z"/>
+    <path d="M0 2C-8 -4 -8 -18 0 -24C8 -18 8 -4 0 2Z" transform="rotate(120)"/>
+    <path d="M0 2C-8 -4 -8 -18 0 -24C8 -18 8 -4 0 2Z" transform="rotate(240)"/>
+  </g>
+  <!-- star (Acadie) -->
+  <path transform="translate(145 380)" d="M0 -16L4.7 -5.5L16 -4.9L7.3 2.5L10 13.5L0 7.5L-10 13.5L-7.3 2.5L-16 -4.9L-4.7 -5.5Z"/>
+  <!-- Parliament Hill: Peace Tower -->
+  <g transform="translate(100 500)">
+    <path d="M-56 24H56"/>
+    <path d="M-50 24V-2H-10M10 -2H50V24"/>
+    <path d="M-50 -2L-45 -12L-40 -2M40 -2L45 -12L50 -2M-30 -2L-26 -9L-22 -2M22 -2L26 -9L30 -2"/>
+    <path d="M-42 6V14M-34 6V14M-26 6V14M-18 6V14M18 6V14M26 6V14M34 6V14M42 6V14"/>
+    <path d="M-10 24V-44H10V24"/>
+    <path d="M-11 -44L0 -70L11 -44"/>
+    <path d="M0 -70V-80M0 -80H8V-75H0"/>
+    <circle cx="0" cy="-32" r="4.5"/>
+    <path d="M-5 24V14A5 5 0 0 1 5 14V24"/>
+    <path d="M-5 -14V-6M5 -14V-6"/>
+  </g>
+</svg>
