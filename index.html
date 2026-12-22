@@ -202,6 +202,13 @@
   .flag svg, .footer-flags svg { width: 27px; height: 18px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(46,38,34,0.15), 0 1px 3px rgba(46,38,34,0.18); }
   .footer-flags { display: flex; gap: 0.6rem; justify-content: center; margin-bottom: 0.9rem; }
   .footer-flags svg { width: 24px; height: 16px; box-shadow: 0 0 0 1px rgba(255,255,255,0.15); }
+
+  /* SCRIPT ACCENTS (Mea Culpa), echoing the About monogram */
+  .script { font-family: 'Mea Culpa', cursive; font-weight: 400; font-style: normal; letter-spacing: 0; }
+  .nav-brand { font-family: 'Mea Culpa', cursive; font-weight: 400; font-size: 2.3rem; line-height: 1; padding-top: 0.3rem; -webkit-text-stroke: 0.5px currentColor; }
+  .hero h1 em { font-family: 'Mea Culpa', cursive; font-style: normal; font-weight: 400; font-size: 1.35em; line-height: 1.05; display: inline-block; margin: 0.1em 0 0.3em; -webkit-text-stroke: 0.6px currentColor; }
+  .cta-banner h2 .script { color: #DDB86C; font-size: 1.45em; line-height: 0.8; text-shadow: 0 0 14px rgba(221,184,108,0.3); }
+  .footer-brand { font-family: 'Mea Culpa', cursive; font-size: 2rem; color: #DDB86C; line-height: 1; margin-bottom: 0.6rem; }
 </style>
 </head>
 <body>
@@ -424,7 +431,7 @@
 
 <!-- CTA BANNER -->
 <section class="cta-banner">
-  <h2>Ready to take the first step?</h2>
+  <h2>Ready to take the <span class="script">first step?</span></h2>
   <p>Whether you have questions or you're ready to get started, I'd love to hear from you. No pressure, no commitment.</p>
   <a href="mailto:cmilot@allonsyfrench.com" class="btn-white">Book your free consultation</a>
   <p class="cta-email">cmilot@allonsyfrench.com</p>
@@ -432,6 +439,7 @@
 
 <!-- FOOTER -->
 <footer>
+  <div class="footer-brand">Allons-y!</div>
   <div class="footer-flags" aria-hidden="true">
     <svg><use href="#flag-ca"/></svg><svg><use href="#flag-qc"/></svg><svg><use href="#flag-on"/></svg><svg><use href="#flag-ac"/></svg><svg><use href="#flag-fr"/></svg>
   </div>
