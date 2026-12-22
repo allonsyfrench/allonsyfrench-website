@@ -17,14 +17,17 @@
     --border: #E5E7EB;
     --white: #FFFFFF;
     --bg: #FAFAFA;
+    --page: #FFFFFF;
+    --surface: #FFFFFF;
+    --nav-bg: rgba(255,255,255,0.95);
   }
 
-  body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); line-height: 1.6; }
+  body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--page); line-height: 1.6; }
 
   /* NAV */
   nav {
     position: sticky; top: 0; z-index: 100;
-    background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+    background: var(--nav-bg); backdrop-filter: blur(8px);
     border-bottom: 1px solid var(--border);
     padding: 0 2rem;
     display: flex; align-items: center; justify-content: space-between;
@@ -58,7 +61,7 @@
   .hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
   .btn-primary { background: var(--blue); color: white; padding: 0.85rem 2rem; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 1rem; transition: background 0.2s; }
   .btn-primary:hover { background: var(--blue-dark); }
-  .btn-secondary { background: white; color: var(--blue); border: 2px solid var(--blue); padding: 0.85rem 2rem; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 1rem; transition: all 0.2s; }
+  .btn-secondary { background: var(--surface); color: var(--blue); border: 2px solid var(--blue); padding: 0.85rem 2rem; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 1rem; transition: all 0.2s; }
   .btn-secondary:hover { background: var(--blue-light); }
 
   /* DIVIDER */
@@ -75,7 +78,7 @@
   .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
   .service-card {
     border: 1px solid var(--border); border-radius: 12px; padding: 2rem;
-    background: white; transition: box-shadow 0.2s, border-color 0.2s;
+    background: var(--surface); transition: box-shadow 0.2s, border-color 0.2s;
   }
   .service-card:hover { box-shadow: 0 8px 24px rgba(37,99,235,0.1); border-color: var(--blue); }
   .service-card.featured { border-color: var(--blue); background: var(--blue-light); }
@@ -83,7 +86,7 @@
   .service-card h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--text); margin-bottom: 0.5rem; }
   .service-card .tagline { font-size: 0.9rem; color: var(--muted); font-style: italic; margin-bottom: 1.25rem; }
   .service-card p { font-size: 0.95rem; color: var(--muted); margin-bottom: 1.5rem; line-height: 1.7; }
-  .service-for { font-size: 0.875rem; color: var(--text); font-weight: 500; padding: 0.75rem 1rem; background: white; border-radius: 8px; border: 1px solid var(--border); }
+  .service-for { font-size: 0.875rem; color: var(--text); font-weight: 500; padding: 0.75rem 1rem; background: var(--surface); border-radius: 8px; border: 1px solid var(--border); }
   .service-for strong { color: var(--blue); display: block; margin-bottom: 0.25rem; }
 
   /* HOW IT WORKS */
@@ -96,7 +99,7 @@
 
   /* PRICING */
   .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
-  .price-card { border: 1px solid var(--border); border-radius: 12px; padding: 1.75rem; background: white; }
+  .price-card { border: 1px solid var(--border); border-radius: 12px; padding: 1.75rem; background: var(--surface); }
   .price-card.highlight { border-color: var(--blue); }
   .price-free { font-size: 1.5rem; font-weight: 700; color: var(--blue); margin-bottom: 0.25rem; }
   .price-amount { font-size: 2rem; font-weight: 700; color: var(--text); margin-bottom: 0.25rem; }
