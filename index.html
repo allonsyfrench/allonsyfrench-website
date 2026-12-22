@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Allons-y! Canadian French Coaching | Ottawa</title>
 <meta name="description" content="One-on-one Canadian French coaching based in Ottawa. Everyday French and Workplace French programs, online via Microsoft Teams.">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&family=Mea+Culpa&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -177,7 +177,16 @@
   .btn-primary, .nav-cta { background: linear-gradient(180deg, #2A4A73 0%, var(--accent) 100%); box-shadow: 0 2px 6px rgba(20,40,65,0.28); }
   .btn-primary:hover, .nav-cta:hover { background: var(--accent-dark); }
   .step-num { background: linear-gradient(145deg, #2E5080, var(--accent-dark)); box-shadow: 0 0 0 4px var(--page), 0 0 0 5px var(--taupe-light); }
-  .about-initial { background: linear-gradient(145deg, #2E5080, var(--accent-dark)); box-shadow: 0 0 0 6px var(--page), 0 0 0 7px var(--gold); }
+  .about-initial {
+    box-sizing: border-box; width: 120px; height: 120px; margin: 10px 0 1.75rem 10px; padding-top: 0.45rem;
+    background: radial-gradient(circle at 35% 28%, #24406A, #101E33 62%, #070E1A);
+    color: #DDB86C; font-family: 'Mea Culpa', cursive; font-size: 2.35rem; font-weight: 400; line-height: 1;
+    text-shadow: 0 0 10px rgba(221,184,108,0.25), 0 1px 0 rgba(0,0,0,0.5);
+    box-shadow: 0 0 0 5px var(--page), 0 0 0 6px var(--gold), 0 0 0 9px var(--page), 0 0 0 10px rgba(143,97,31,0.45), 0 10px 24px rgba(7,14,26,0.3);
+  }
+  @media (max-width: 680px) {
+    .about-initial { width: 96px; height: 96px; font-size: 1.9rem; padding-top: 0.35rem; }
+  }
   .dot { background: var(--gold); }
   .about-facts li { border-bottom-color: var(--taupe-light); }
   .coming-soon { background: linear-gradient(160deg, #E6D9C6, #DCCDB8); border-color: var(--taupe); color: #5E5248; }
